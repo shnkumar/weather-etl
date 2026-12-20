@@ -20,4 +20,6 @@ def run():
 if __name__ == "__main__":
     run()
     print("Weather ETL process completed successfully.")
+    print(f"Raw data saved to: {settings.RAW_DIR}")
+    print(f"Processed data saved to: {settings.PROCESSED_DIR}")
     
